@@ -1,0 +1,15 @@
+{
+  "screenshot_folder": "logs/screenshots/",
+  "url": "https://rpachallenge.com/",
+  "username": "",
+  "password": "",
+  "wait_time_in_minutes": 2,
+  "ativar_log": true,
+  "nivel_log": "INFO",
+  "browser": "chrome",
+  "headless": true,
+  "download_dir": "downloads",
+  "limpar_cache_no_start": true,
+  "service_bus_connection_str": "", 
+  "service_bus_queue_name": "rpa-challenge-queue"
+}
